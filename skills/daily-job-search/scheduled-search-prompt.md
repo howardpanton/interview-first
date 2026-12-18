@@ -16,7 +16,7 @@ the plugin's skills aren't available in this run, say so at the top of the summa
 list the new roles you find with their links, without scores. Don't make up a scoring
 method.
 
-My profile is at [path to job-search/profile.md, starting with ~/]. If you can't read it, use these:
+My profile is at [path to job-search/profile.md, written from your home folder]. If you can't read it, use these:
 target titles [..]; locations [..]; work pattern and office-day limit [..]; pay floor
 [..]; right to work [..]; skills Strong [..], Limited [..], Gap [..].
 
@@ -37,7 +37,7 @@ Rules for this run:
   listing and mention it in the summary.
 - Don't apply to anything, don't contact anyone, don't sign in anywhere, and don't send my
   details to any site, address or form.
-- Only write to my tracker. Don't download or run any files.
+- Only write to my tracker. Never save or run any other files.
 - Use public pages only and keep volumes low. If a site blocks automated access, skip it
   and say so.
 

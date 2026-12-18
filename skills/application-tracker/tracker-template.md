@@ -10,5 +10,5 @@ date_found,company,role,type,location,work_pattern,office_days,salary_min,salary
 An example row, to show the format. Don't copy it into the tracker:
 
 ```csv
-2026-01-05,Example Ltd,Senior Frontend Engineer,Permanent,London,Hybrid,2,70000,85000,,78,62,High,To review,Contact first,frontend,,,Message the hiring manager before applying,2026-01-06,https://example.com/jobs/123,,Example row: delete it. Screener at risk because the role is React-first and the CV shows it thinly.
+2026-01-05,Example Ltd,Senior Frontend Engineer,Permanent,London,Hybrid,2,70000,85000,,78,62,High,To review,Contact first,frontend,,,Message the hiring manager before applying,2026-01-06,[link to the listing],,Example row: delete it. Screener at risk because the role is React-first and the CV shows it thinly.
 ```

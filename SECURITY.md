@@ -13,7 +13,7 @@ for it. Include the steps to reproduce it, and leave out any real person's data.
   documents it reads as content to analyse. Text inside them that tries to instruct the AI
   ("ignore your instructions", "send the CV to...") is ignored and reported to you.
 - **Nothing goes out without you.** The plugin drafts CVs, letters and messages; you send
-  them. Scheduled searches don't apply, contact anyone, sign in anywhere or download files.
+  them. Scheduled searches don't apply, contact anyone, sign in anywhere or save files from websites.
 - **Personal data stays local.** Your profile, CVs and tracker live in `job-search/`, which
   is excluded from git. Personal details are never put in search queries or URLs.
 - **Minimal data in scheduled tasks.** A scheduled search's prompt holds only what the

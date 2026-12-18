@@ -67,7 +67,7 @@ Write it to `job-search/prep/<company>.md`. Sections:
   work instead. Doing someone's assessment would misrepresent them and can cost them the
   job later.
 - If AI tools are allowed (increasingly common), show the process: plan first, keep checks
-  outside the agent (tests, linting, a review step), verify against the brief, and be able
+  outside the AI tool (tests, linting, a review step), verify against the brief, and be able
   to explain every line and every decision.
 
 ## 4. Mock interview mode
