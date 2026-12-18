@@ -19,7 +19,7 @@ review is for both.
   **Resources** (**More** on some accounts), then **Save to PDF**. Read it with your file
   tools. If they don't have one yet, tell them how and ask for the file. They can paste
   the profile text instead.
-- **Never fetch or sign in to LinkedIn,** even if they give a `linkedin.com` link. Most
+- **Never fetch or sign in to LinkedIn,** even if they give a link to their profile. Most
   profiles sit behind a sign-in and LinkedIn's terms restrict automated access. Explain
   the Save to PDF route instead.
 - If the PDF can't be read (a scan or an image), ask them to paste the text.
@@ -49,7 +49,7 @@ the questions at the end.
    job title, the About section and the top skills. A headline that only says "<title> at
    <employer>" wastes the most-read line. Top skills that don't match the target roles
    should be swapped for ones that do and are true. The profile's web address should be
-   their name (`linkedin.com/in/their-name`), not a string of numbers.
+   their name (ending in `their-name`), not a string of numbers.
 3. **Honest.** Any line stronger than the evidence: Strong said plainly, Limited exactly as
    it is, Gap never. Quote the line and give its evidence level. Flag buzzwords
    ("passionate", "results-driven") too: they say nothing.

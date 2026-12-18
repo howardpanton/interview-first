@@ -54,15 +54,15 @@ Used by `/interview-first:setup` (final step) and `/interview-first:schedule`.
 3. **Ask two things in one message:** what time (suggest a weekday time before they start
    their day, avoiding exactly on the hour), and where results should go if the tracker
    can't be reached (see step 5).
-4. **Write the prompt from `${CLAUDE_PLUGIN_ROOT}/examples/scheduled-search-prompt.md`,** filled in from
+4. **Write the prompt from the [prompt template](scheduled-search-prompt.md),** filled in from
    `job-search/profile.md`. Each run starts fresh with no memory of this conversation, so
    put what the search needs in the prompt itself, and nothing more: target titles,
    locations and work pattern, office-day limit, pay floor, right to work, and skills
    grouped as Strong, Limited and Gap (names only, no examples). The prompt is stored by
    the scheduling service, so **leave out** the user's name, contact details, current
    salary, employer names, CV text and anything from section 5 of `interview-first:job-search-core`. Also
-   give the path to the profile, starting with `~/` rather than the full path (which
-   holds their account name), so a run that can read files uses the full version.
+   give the path to the profile, written from the home folder rather than the full path
+   (which holds their account name), so a run that can read files uses the full version.
    Show the user the prompt before creating the task.
 5. **Check what a scheduled run can reach.** Some scheduled runs happen in
    the cloud, without access to files on the user's computer.
@@ -70,7 +70,7 @@ Used by `/interview-first:setup` (final step) and `/interview-first:schedule`.
    - A local `job-search/tracker.csv` only works if the task runs on their computer. If you
      can't be sure, have the prompt fall back to listing the roles in its summary, and
      tell the user they can paste that summary into a chat and ask to add the roles.
-   - The plugin itself: a cloud run may not have it installed. The prompt's fallback then
+   - The plugin itself: a cloud run may not have it available. The prompt's fallback then
      lists the new roles with links, unscored. Tell the user if that's likely.
 6. **Create the task** named "Interview First daily job search", on weekdays at the chosen
    time, using their time zone.

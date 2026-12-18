@@ -17,7 +17,7 @@ conversations, not submissions.
 ## Before day 1 (one or two sessions)
 
 - [ ] Fill in your profile (`/interview-first:setup`). Be honest about Strong, Limited and Gap.
-- [ ] Do the "true but missing" exercise in `cv-gaps-exercise.md`.
+- [ ] Do the "true but missing" exercise (ask Claude to run it with you).
 - [ ] Build your master CV, then 2 or 3 base versions, one per lane.
 - [ ] Update your LinkedIn or equivalent profile to match the lead version: headline,
       about section, the same job titles and dates as your CV

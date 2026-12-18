@@ -5,7 +5,8 @@ Every CV starts from the HTML below. Write it out as `job-search/cv/master.html`
 example (Alex Morgan) with the candidate's own details, and keep these layout rules:
 
 - One column, real text, standard headings: Summary, Experience, Skills, Education.
-- Contact details in the body, never in a page header or footer.
+- Contact details in the body, never in a page header or footer. Replace each entry in
+  square brackets, and make the website and GitHub entries links that show the address.
 - Job title, company and dates on their own line for each role.
 - A4 with the margins set in the `@page` rule. Body text 10.5pt; never below 10pt.
 - No scripts, no external fonts or images, and no links to other files: the page must
@@ -65,9 +66,7 @@ The user saves it as a PDF from their browser (see "Saving as PDF" in the skill)
 <h1>Alex Morgan</h1>
 <p class="title">Senior Software Engineer, Frontend</p>
 <p class="contact">
-  Manchester, UK &middot; alex.morgan@example.com &middot; 07700 900000 &middot;
-  <a href="https://example.com">example.com</a> &middot;
-  <a href="https://github.com/example">github.com/example</a>
+  Manchester, UK · [email address] · 07700 900000 · [website] · [GitHub profile]
 </p>
 
 <h2>Summary</h2>
@@ -78,8 +77,8 @@ The user saves it as a PDF from their browser (see "Saving as PDF" in the skill)
   release pipeline.
 </p>
 <p class="summary">
-  Since 2025 most of my delivery runs through AI coding agents, with tests and review
-  checks that sit outside the agent. Looking for a lead role where frontend quality and
+  Since 2025 most of my delivery runs through AI coding tools, with tests and review
+  checks that sit outside the tool. Looking for a lead role where frontend quality and
   AI-assisted delivery both matter.
 </p>
 
@@ -96,7 +95,7 @@ The user saves it as a PDF from their browser (see "Saving as PDF" in the skill)
     <li>Moved the app from a single bundle to a monorepo of 12 feature libraries, cutting CI time from 24 to 9 minutes.</li>
     <li>Built a shared component library used by three product teams, with Storybook docs and visual tests.</li>
     <li>Introduced feature flags so new screens run beside old ones and switch per customer without a release.</li>
-    <li>Set up AI-assisted delivery: shared prompts and agent workflows from ticket to tested pull request, with a person reviewing every change.</li>
+    <li>Set up AI-assisted delivery: shared prompts and workflows from ticket to tested pull request, with a person reviewing every change.</li>
   </ul>
 </div>
 
@@ -119,7 +118,7 @@ The user saves it as a PDF from their browser (see "Saving as PDF" in the skill)
   <p><strong>Frameworks</strong> Angular, React (one production app), RxJS, Nx</p>
   <p><strong>Testing</strong> Jest, Cypress, Playwright, Storybook</p>
   <p><strong>Delivery</strong> GitHub Actions, Docker, AWS (S3, CloudFront), feature flags</p>
-  <p><strong>AI</strong> Claude Code, GitHub Copilot, agent workflows, prompt and context design</p>
+  <p><strong>AI</strong> Claude, GitHub Copilot, AI-assisted workflows, prompt and context design</p>
   <p><strong>Ways of working</strong> Agile, cross-functional teams, mentoring, user testing</p>
 </div>
 

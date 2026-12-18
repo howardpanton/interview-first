@@ -2,7 +2,8 @@
 
 A cover letter starts from the HTML below. Write it out as
 `job-search/applications/<company>/cover-letter.html`, replace the fictional example
-(Alex Morgan applying to Example Co) with the real letter, and keep these layout rules:
+(Alex Morgan applying to Example Co) with the real letter, replace the entries in square
+brackets, and keep these layout rules:
 
 - One page, A4, with the margins set in the `@page` rule. Body text 11pt.
 - Name and contact line at the top, in the body, not in a page header or footer.
@@ -32,7 +33,7 @@ The user saves it as a PDF from their browser (see "Saving as PDF" in the
 </style>
 </head>
 <body>
-<p class="from"><strong>Alex Morgan</strong><br>alex.morgan@example.com &middot; example.com</p>
+<p class="from"><strong>Alex Morgan</strong><br>[email address] · [website]</p>
 
 <p>Dear Sam,</p>
 
@@ -42,13 +43,13 @@ The user saves it as a PDF from their browser (see "Saving as PDF" in the
 
 <p><strong>Design systems.</strong> I built the component library three of our product teams now use, with Storybook documentation and visual tests.</p>
 
-<p><strong>AI-assisted delivery.</strong> Most of my work now runs through coding agents, with tests and review outside the agent and a person checking every change.</p>
+<p><strong>AI-assisted delivery.</strong> Most of my work now runs through AI coding tools, with tests and review outside the tool and a person checking every change.</p>
 
 <p>To be straightforward: my React production experience is one app, and most of my work is in Angular. My depth is in TypeScript, component architecture and testing, which carry across directly, and I'm building React work in public to close the gap.</p>
 
 <p>Your recent move into same-day delivery planning is the kind of problem I most enjoy: dense screens where operators make quick decisions.</p>
 
-<p>Thank you for considering my application. You can see more of my work at example.com.</p>
+<p>Thank you for considering my application. You can see more of my work at [website].</p>
 
 <p>Kind regards,<br><br>Alex Morgan</p>
 </body>

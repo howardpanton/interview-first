@@ -54,27 +54,21 @@ helped more:
 
 **Guides**
 
-- [The 60-day interview plan](guides/60-day-interview-plan.md): weekly targets, outcome
+- [The 60-day interview plan](skills/application-tracker/60-day-interview-plan.md): weekly targets, outcome
   checkpoints and what to change when the numbers fall short.
-- [The "true but missing" exercise](guides/cv-gaps-exercise.md): find the good evidence
+- [The "true but missing" exercise](skills/cv-tailor/cv-gaps-exercise.md): find the good evidence
   your CV leaves out.
 - [How screeners read your CV](guides/how-screeners-read-your-cv.md)
 - [Leaving well](guides/leaving-well.md): redundancy, notice and telling new employers.
 
-**Templates:** a [profile](templates/profile.md), a screener-friendly
+**Templates:** a [profile](skills/job-search-core/profile-template.md), a screener-friendly
 [CV](skills/cv-tailor/cv-template.md) and [cover letter](skills/cover-letter/cover-letter-template.md)
 (HTML inside each file), and a [tracker](skills/application-tracker/tracker-template.md). See a [sample score](examples/sample-score.md).
 
-## Install
+## Get started
 
-In Claude Code:
-
-```
-/plugin marketplace add howardpanton/interview-first
-/plugin install interview-first@interview-first
-```
-
-Then, in an empty folder for your job search:
+Add Interview First from the plugin directory in Claude. Then, in an empty folder for your
+job search:
 
 ```
 /interview-first:setup
@@ -90,7 +84,7 @@ set this up, change it or turn it off later with `/interview-first:schedule`.
 
 This needs a Claude setup that can run scheduled tasks. If yours can't, run
 `/interview-first:search` each morning instead. Some scheduled runs happen in the cloud:
-they can't reach files on your computer, and may not have this plugin installed. A tracker
+they can't reach files on your computer, and may not have this plugin available. A tracker
 in a connected spreadsheet (such as Google Sheets) works either way. Otherwise the run lists
 the roles in its summary for you to add, without scores if the plugin isn't there.
 
@@ -108,7 +102,7 @@ their own page size and margins.
 
 | What | Where | Notes |
 | --- | --- | --- |
-| Profile, CVs, letters, prep packs, outcomes | `job-search/` in your own folder | Excluded from git by `.gitignore`. Don't commit it to a public repository |
+| Profile, CVs, letters, prep packs, outcomes | `job-search/` in your own folder | Claude checks that git ignores it. Don't commit it to a public repository |
 | Tracker | `job-search/tracker.csv`, or a spreadsheet you choose | Contacts by name and role only |
 | Daily search | A scheduled task in your Claude account | Its prompt holds only titles, places, limits, pay floor and skill names |
 
