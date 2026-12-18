@@ -1,6 +1,6 @@
 # Interview First
 
-A Claude plugin for a job search that aims at **interviews**, not application counts.
+A job-search kit for Claude that aims at **interviews**, not application counts.
 
 It scores each role two ways, tailors your CV and cover letter without overclaiming, drafts
 messages to the people who can actually hire you, keeps your tracker honest and prepares
@@ -67,8 +67,7 @@ helped more:
 
 ## Get started
 
-Add Interview First from the plugin directory in Claude. Then, in an empty folder for your
-job search:
+Open Claude in an empty folder for your job search and run:
 
 ```
 /interview-first:setup
@@ -88,8 +87,8 @@ they can't reach files on your computer, and may not have this plugin available.
 in a connected spreadsheet (such as Google Sheets) works either way. Otherwise the run lists
 the roles in its summary for you to add, without scores if the plugin isn't there.
 
-**Not using Claude Code?** The skills are plain Markdown. Open a skill's `SKILL.md`, paste
-it into a chat with your profile or CV, then ask for what you need. The guides work on
+**Not using Claude Code?** The skills are plain Markdown. Paste one into a chat with your
+profile or CV, then ask for what you need. The guides work on
 their own, and you can copy the CV and cover-letter HTML out of their template files.
 
 **PDFs:** open the HTML CV or cover letter in your browser and choose **Print → Save as
